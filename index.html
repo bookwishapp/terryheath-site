@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Terry Heath — game designer, artist, and maker of things. Creator of Gone Goat, a card game coming to Kickstarter." />
+
+  <meta property="og:title" content="Terry Heath" />
+  <meta property="og:description" content="Game designer, artist, and maker of things." />
+  <meta property="og:type" content="website" />
+  <!-- <meta property="og:image" content="./assets/avatar.png" /> -->
+
+  <title>Terry Heath — Game Designer & Artist</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main>
+
+    <!-- =============================================
+         HERO — Avatar + name + tagline + social links
+    ============================================= -->
+    <section class="hero">
+      <div class="container">
+
+        <img
+          class="avatar"
+          src="./assets/avatar.png"
+          alt="Terry Heath — illustrated portrait"
+          width="400"
+          height="400"
+          loading="eager"
+          fetchpriority="high"
+        />
+
+        <h1>Terry Heath</h1>
+
+        <p class="tagline">
+          Game designer, artist, and chronic maker of things.
+        </p>
+
+        <nav class="social-nav" aria-label="Social links">
+          <a href="https://instagram.com/terryheathart" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+            @terryheathart
+          </a>
+          <a href="https://www.webtoons.com/p/community/en/u/terryheath" target="_blank" rel="noopener noreferrer" class="social-link">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+            Comics on Webtoons
+          </a>
+        </nav>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         PROJECTS
+    ============================================= -->
+    <section class="projects">
+      <div class="container">
+
+        <h2 class="section-label">What I'm making</h2>
+
+        <!-- GONE GOAT — featured card -->
+        <a
+          href="https://gonegoat.terryheath.com"
+          class="project-card project-card--featured"
+          aria-label="Gone Goat — visit the game page"
+        >
+          <div class="project-thumb">
+            <img
+              src="./assets/gone-goat-thumb.png"
+              alt="Gone Goat card game poster"
+              width="600"
+              height="900"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="project-info">
+            <span class="project-type">Card Game &nbsp;·&nbsp; Kickstarter</span>
+            <h3 class="project-title">Gone Goat</h3>
+            <p class="project-desc">
+              A chaotic, Rummy-style card game for 2–8 players — goats stealing books, chaos guaranteed. Coming to Kickstarter.
+            </p>
+            <span class="project-cta">
+              See the game
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </span>
+          </div>
+        </a>
+
+        <!-- WEBTOONS — secondary card -->
+        <a
+          href="https://www.webtoons.com/p/community/en/u/terryheath"
+          class="project-card project-card--secondary"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Terry Heath comics on Webtoons"
+        >
+          <div class="project-info">
+            <span class="project-type">Comic Strip &nbsp;·&nbsp; Webtoons</span>
+            <h3 class="project-title">My Comics</h3>
+            <p class="project-desc">
+              Original strips and stories. Updated on Webtoons — free to read.
+            </p>
+            <span class="project-cta">
+              Read on Webtoons
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </span>
+          </div>
+
+          <!-- Decorative accent — matches the Webtoons brand adjacent feel -->
+          <div class="project-accent" aria-hidden="true"></div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <nav class="footer-social" aria-label="Social links">
+        <a href="https://instagram.com/terryheathart" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.webtoons.com/p/community/en/u/terryheath" target="_blank" rel="noopener noreferrer">Webtoons</a>
+        <a href="https://gonegoat.terryheath.com">Gone Goat</a>
+      </nav>
+
+      <p class="footer-legal">
+        &copy; <span id="year"></span> Terry Heath. All rights reserved.
+      </p>
+
+    </div>
+  </footer>
+
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
